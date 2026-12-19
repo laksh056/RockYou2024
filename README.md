@@ -3,6 +3,10 @@
 [![GitHub Stars](https://img.shields.io/github/stars/exploit-development/RockYou2024.svg?style=social)](https://github.com/exploit-development/RockYou2024/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/exploit-development/RockYou2024.svg?style=social)](https://github.com/exploit-development/RockYou2024/network/members)
 
+## Update
+
+The computer that was hosting the below link was reformatted and the original files that were being shared are saved to a physical hard dive. If someone ever really wants this they can message me and I can re-upload it. Since there was very few downloads I assume this can die peacefully.
+
 ## Background
 
 A popular hacking forum recently witnessed the leak of an enormous password compilation, dubbed RockYou2024. This leak contains a staggering 9,948,575,739 unique plaintext passwords, posing severe dangers to users who reuse passwords.
